@@ -1,0 +1,6 @@
+{
+  "name": "Wayback Site Restorer",
+  "description": "Restore and rebuild archived websites from the Wayback Machine. Download full sites (HTML/CSS/JS) or preview them directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
